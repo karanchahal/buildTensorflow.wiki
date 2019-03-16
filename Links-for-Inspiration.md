@@ -2,3 +2,4 @@
 - [Very Nice Small Deep Learning Framework in C++.](https://github.com/clab/dynet)
 - [Swift For tensorflow: Great API Inspiration](https://www.youtube.com/watch?v=s65BigoMV_I)
 - [C++ Testing](https://github.com/google/googletest/blob/master/googletest/docs/primer.md)
+- [GPU Tips for Performance](http://on-demand.gputechconf.com/gtc/2017/presentation/s7122-stephen-jones-cuda-optimization-tips-tricks-and-techniques.pdf)
