@@ -63,7 +63,7 @@ Have you ever wanted to go looking into the Pytorch codebase trying to find how 
 
 And, that is why this project exists. 
 
-We want to give readers interested in deep learning frameworks an idea of how everything works under the hood by providing a clear and concise codebase that is less than 1000k lines of code, expertly documented and tested rigorously.
+We want to give readers interested in deep learning frameworks an idea of how everything works under the hood by providing a clear and concise codebase that is less than 1000 lines of code, expertly documented and tested rigorously.
 
 ## Goals
 
